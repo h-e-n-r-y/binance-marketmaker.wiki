@@ -3,7 +3,7 @@
 This Application can be a starting point for developing Trading-Interfaces for http://www.Binance.com/ .
 
 ## Key Features
-* Uses the official Binance-Java-Rest API: https://github.com/h-e-n-r-y/binance-java-api
+* Uses the official Binance-Java-Rest API: https://github.com/binance-exchange/binance-java-api
 * Uses spring-data-jpa to store Data in a H2-Database
 * Uses spring-security for Authentication/Authorization
 * Uses Thymeleaf-Template-Engine
